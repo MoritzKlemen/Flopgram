@@ -1,0 +1,35 @@
+type,creator,description,likes,comments,resolution,length
+V,lukas.mueller,Review of latest smartphone features,980,120,,95
+I,lukas.mueller,Minimalist desk setup,640,70,1920x1080,
+I,anna.schmidt,Sunset at a beach in Thailand,1500,230,1920x1080,
+V,anna.schmidt,Travel vlog from Bali,1800,260,,210
+I,anna.schmidt,Mountain view in Austria,1200,140,2048x1365,
+I,maximilian.weber,Homemade pasta dish,870,95,1080x1080,
+V,maximilian.weber,Street food tour video,1400,180,,160
+V,sophie.wagner,Full body workout routine,2100,310,,180
+I,sophie.wagner,Healthy meal prep,950,110,1080x1080,
+V,leon.fischer,Guitar cover of popular song,760,80,,140
+I,mia.mayer,Black and white street photography,1320,150,2048x1365,
+I,mia.mayer,Portrait in natural light,980,100,1365x2048,
+V,felix.huber,Live gaming highlights montage,1890,275,,240
+V,felix.huber,Funny in-game moments,1200,150,,180
+I,lena.bauer,Workspace setup for productivity,980,110,1920x1200,
+V,lena.bauer,Business tips for beginners,1500,200,,220
+I,jonas.schneider,Current book recommendation stack,430,45,1200x800,
+V,emilia.hoffmann,Hiking through alpine landscape,1600,200,,210
+I,emilia.hoffmann,Lake view during hike,1100,130,1920x1080,
+I,david.koenig,Perfect morning coffee shot,390,30,1080x1350,
+I,laura.klein,Digital illustration of fantasy character,1750,260,2000x2000,
+V,laura.klein,Speed painting process,1600,210,,190
+V,tim.richter,Playing with my dog in the park,820,95,,75
+V,sarah.wolf,Morning yoga flow session,1450,180,,160
+I,sarah.wolf,Yoga pose tutorial image,700,85,1080x1350,
+V,paul.schroeder,Startup pitch presentation tips,2200,340,,300
+I,paul.schroeder,Office workspace snapshot,900,120,1920x1080,
+I,julia.neumann,Outfit of the day street style,990,120,1080x1350,
+V,niklas.schwarz,Day in the life of a student vlog,670,70,,200
+I,hannah.zimmermann,DIY home decoration project,540,60,1600x1200,
+V,hannah.zimmermann,DIY tutorial video,880,95,,210
+V,tobias.braun,In-depth tech gadget review,1300,150,,260
+I,lea.krueger,Cycling route through countryside,880,90,1920x1080,
+V,lea.krueger,Cycling training tips,920,100,,180
